@@ -1,16 +1,16 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-
-const App = () => {
-    return (
-        <div>
-            <h1>Hello, React!</h1>
-        </div>
-    );
-};
+import App from "./components/App";
+import { BrowserRouter } from "react-router-dom";
 
 const rootElement = document.getElementById("root");
 
 if (rootElement) {
-    ReactDOM.createRoot(rootElement).render(<App />);
+    ReactDOM.createRoot(rootElement).render(
+        <React.StrictMode>
+            <BrowserRouter>
+                <App />
+            </BrowserRouter>
+        </React.StrictMode>
+    );
 }
